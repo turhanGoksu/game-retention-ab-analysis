@@ -1,0 +1,13 @@
+# Data is downloaded from Kaggle, never committed (see README)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
