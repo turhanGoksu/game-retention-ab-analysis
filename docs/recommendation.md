@@ -20,6 +20,7 @@ Three caveats:
 
 1. **The groups are not split exactly 50/50** (44,700 vs 45,489 players). A gap this large happens by chance less than 1% of the time, and we did not find the cause.
    The data has no platform, country or date, so we could not check whether one group got a different mix of players.
+   Even in the worst case, if all the missing players had quit, the gate at level 30 still wins: 1 to 12 more players per 1,000 come back on day 7 (95% confidence).
 2. **All players were new.** They installed the game during the test, so existing players may react differently to a change.
 3. **There are no dates.** We cannot tell whether the effect grows or fades over time.
 
