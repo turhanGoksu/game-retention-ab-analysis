@@ -10,6 +10,8 @@ With the gate at level 40, day-7 retention fell from 19.0% to 18.2%: a differenc
 Two caveats: the groups were not split exactly 50/50 (a sample ratio mismatch whose cause was not found), and all players installed the game during the test, so the result applies to new players.
 The repo also contains a churn model that shows how a leaky feature inflates AUC from 0.72 to 0.88, and a Data Studio dashboard for the LiveOps team.
 
+Recommendation for the product team: [docs/recommendation.md](docs/recommendation.md).
+
 Tools: Python (pandas, SciPy, statsmodels, scikit-learn), BigQuery SQL and Data Studio.
 
 ## Dashboard
