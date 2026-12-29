@@ -4,7 +4,13 @@ A/B test analysis of the Cookie Cats mobile game: should the first gate move fro
 
 ## Summary
 
-_To be written._
+Cookie Cats is a mobile puzzle game where players reach gates that make them wait or pay before they can continue.
+In an A/B test with 90,188 new players, the first gate was moved from level 30 to level 40.
+With the gate at level 40, day-7 retention fell from 19.0% to 18.2%: a difference of 0.82 points (95% CI 0.31 to 1.33, p = 0.002), while day-1 retention showed no clear difference. **The gate should stay at level 30.**
+Two caveats: the groups were not split exactly 50/50 (a sample ratio mismatch whose cause was not found), and all players installed the game during the test, so the result applies to new players.
+The repo also contains a churn model that shows how a leaky feature inflates AUC from 0.72 to 0.88, and a Data Studio dashboard for the LiveOps team.
+
+Tools: Python (pandas, SciPy, statsmodels, scikit-learn), BigQuery SQL and Data Studio.
 
 ## Dashboard
 
