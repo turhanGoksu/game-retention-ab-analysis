@@ -12,6 +12,8 @@ The repo also contains a churn model that shows how a leaky feature inflates AUC
 
 Recommendation for the product team: [docs/recommendation.md](docs/recommendation.md).
 
+Short version as a Kaggle notebook: [Cookie Cats A/B Test: SRM, CIs and a Data Leak](https://www.kaggle.com/code/turhangksu/cookie-cats-a-b-test-srm-cis-and-a-data-leak).
+
 Tools: Python (pandas, SciPy, statsmodels, scikit-learn), BigQuery SQL and Data Studio.
 
 ## Dashboard
